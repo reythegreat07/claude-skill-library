@@ -20,6 +20,11 @@ Search it with Grep for two to six words from the task, plus the stack (for exam
 - No clear match: do the task normally. Do not force a skill.
 - A task with two or more distinct steps (build then check, design then animate, audit then ship): read `references/chains.md` in this skill's folder, say which chain you are following, and load each skill only when its step starts.
 
+## Delegate large tasks
+When a task is large and splits into independent parts (tests for several modules, repetitive edits across many files, broad research), use the `agy-agents` skill to save Claude usage. Do small or tightly coupled work yourself.
+
+Before launching, say in one or two lines what each agent will do and that they run with permissions skipped, then wait for a yes.
+
 ## 3. Apply
 Read the chosen `SKILL.md`, then only the reference files this task needs. Tell the user in one line: "Using <skill> from the library."
 
