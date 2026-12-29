@@ -7,6 +7,7 @@ Not active: a skill loads only once its folder is copied into `.claude/skills/`.
 | website-legal-checklist | written from the second reel |
 | production-ready | written from the third reel |
 | launch-hardening | written here: 200 security and legal checks |
+| agy-agents | written here: parallel Antigravity agents |
 | astryx | [meta/astryx](https://github.com/meta/astryx) |
 | hairline-adopt | [lucasmarkes/hairline](https://github.com/lucasmarkes/hairline) |
 | hairline-create | [lucasmarkes/hairline](https://github.com/lucasmarkes/hairline) |

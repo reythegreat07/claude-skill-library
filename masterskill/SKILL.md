@@ -18,6 +18,7 @@ Search it with Grep for two to six words from the task, plus the stack (for exam
 - Pick the most specific match. Use one skill, or two or three if they cover different parts of the task.
 - A skill already active in this session wins over a library copy.
 - No clear match: do the task normally. Do not force a skill.
+- A task with two or more distinct steps (build then check, design then animate, audit then ship): read `references/chains.md` in this skill's folder, say which chain you are following, and load each skill only when its step starts.
 
 ## 3. Apply
 Read the chosen `SKILL.md`, then only the reference files this task needs. Tell the user in one line: "Using <skill> from the library."
