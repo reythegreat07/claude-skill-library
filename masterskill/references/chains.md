@@ -15,6 +15,9 @@ Paths are relative to the library root; each means `<path>/SKILL.md`.
 | Animation on mobile | `animate-expo` |
 | Ship | `best-practices` → `seo` → `core-web-vitals` → the host's deploy skill (`deploy-to-vercel` for Vercel) |
 | Before launch (added) | `production-ready` → `launch-hardening` → `website-legal-checklist` if it serves India |
+| Security audit | `security-audit` → `launch-hardening` for the fixes |
+| Generic-looking site | `nine-design-moves` → `accessibility` → `performance` |
+| 32-point production pass | `production-32` → `security-audit` |
 | Backend feature (added) | `ecc/skills/api-design` → `ecc/skills/backend-patterns` → `ecc/skills/security-review` |
 | Database change (added) | `ecc/skills/postgres-patterns` → `ecc/skills/database-migrations` |
 
